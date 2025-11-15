@@ -1,0 +1,216 @@
+.container { 
+  display: flex;
+  height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background-color: #6a1b9a;
+  color: white;
+  padding: 20px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.sidebar ul li {
+  padding: 12px;
+  cursor: pointer;
+  text-align: left;
+  border-radius: 4px;
+}
+
+.sidebar ul li:hover {
+  background-color: #9532db;
+}
+
+/* Main Content */
+.content {
+  flex-grow: 1;
+  padding: 20px;
+  background: #ecf0f1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Dashboard Insights Layout */
+.dashboard-insights {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  width: 100%;
+}
+
+.dashboard-box {
+  background: #9532db;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  flex-basis: 250px;
+  color: white;
+}
+
+/* Profile Card Styles */
+.dashboard-card {
+  background: #4a015c;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  width: 60%;
+  color: white;
+}
+
+.profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.profile-photo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffdd57;
+}
+
+h3 {
+  font-size: 20px;
+  color: #ffdd57;
+  margin-top: 15px;
+  text-transform: uppercase;
+}
+
+.user-details, .vehicle-details {
+  text-align: left;
+  margin-top: 20px;
+  padding: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+p {
+  font-size: 16px;
+  color: #f5f5f5;
+  margin: 8px 0;
+}
+
+i {
+  color: #ffdd57;
+  margin-right: 8px;
+}
+
+/* Payment & Parking History Styles */
+.history-section {
+  width: 100%;
+  max-width: 900px;
+  background-color: #4a015c;
+  color: white;
+  margin-top: 20px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.history-section h3 {
+  color: #ffdd57;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.history-entry {
+  background-color: rgba(255, 255, 255, 0.08);
+  margin: 10px 0;
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: #f5f5f5;
+  display: flex;
+  flex-direction: column;
+}
+
+.history-entry span {
+  margin-bottom: 5px;
+}
+
+/* Buttons */
+.actions {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  background: #ffdd57;
+  color: #4a015c;
+  border: none;
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #fff;
+  color: #4a015c;
+}
+
+.logout-button {
+  background: #e63946;
+  color: white;
+}
+
+.logout-button:hover {
+  background: white;
+  color: #e63946;
+}
+
+.message {
+  margin-top: 15px;
+  font-size: 14px;
+  color: #ffdd57;
+  font-weight: bold;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .dashboard-insights {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .dashboard-card, .history-section {
+    width: 90%;
+  }
+}
